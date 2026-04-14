@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Markup</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+     <script>
+      $(document).ready(function(){
+        $(".slider").bxSlider();
+      });
+    </script>
+
+</head>
+<body>
+
+<div id="wrapper">
+
+    <div id="header">
+        <img src="data:image/png;base64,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.jpg" width="50" alt="Nike.jordan"  />
+        <ul id="menu-utama">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Tutorial</a></li>
+            <li><a href="#">Video</a></li>
+        </ul>
+
+        <form>
+            <input type="text" name="search" />
+        </form>
+    </div><!-- Penutup div header -->
+    <div class="slider">
+      <img src="landscape.jpg" alt="slide1"/></div>
+      </div>
+
+    <div daftar="daftar-arttikel"></div>
+
+        <div class="artikel">
+            <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//catalog-image/98/MTA-115245197/brd-44261_sepatu-wipaka-sneakers-casual-sport-sepatu-jordan_full01-236359eb.jpg" alt="Gambar Artikel" />
+            <h1>Nike AIR Jordan</h1>
+            <b>apr 14, 2026</b> <b>price: Rp5.000.000</b>
+            <p>These are high-top shoes similar to Air Jordan 1 from Nike, with a simple white and gray design that looks clean and stylish.</p>
+            <a href="#">Watch This</a>
+        </div>
+
+        <div class="artikel">
+            <img src="https://sneakerbardetroit.com/wp-content/uploads/2023/01/Air-Jordan-1-Across-The-Spider-Verse-DV1748-601-Release-Date-7.jpg" alt="Gambar artikel" />
+            <h1>Jordanxspiderman AIR</h1>
+            <b>apr 14, 2026</b> <b>price: Rp20.000.000</b>
+            <p>These are high-top shoes similar to Air Jordan 1 from Nike, featuring a red spider-web design inspired by Spider-Man. They look unique, eye-catching, and are suitable for both fashion and sports</p>
+            <a href="#">Watch This</a>
+        </div>
+
+        <div class="artikel">
+            <img src="bag jordan.jpg"alt="Gambar Artikel" />
+            <h1>bag AIR school</h1>
+            <b>apr 14, 2026</b> <b>price: Rp15.000.000</b>
+            <p>A stylish white backpack inspired by Jordan, featuring a bold black Jumpman logo on the front. It has a clean, sporty design with a front zip pocket and a matching small pouch on the side, perfect for everyday use.</p>
+            <a href="#">Watch This</a>
+        </div>
+
+    </div><!-- Penutup div daftar-artikel -->
+    <div id="sidebar">
+        <h2>Who we are?</h2>
+        <p>
+            jordan air adalah salah satu seri sepatu dan brand nike yang dibuat khusus untuk legenda basket michael jordan
+        </p>
+
+        <h2>Artikel berdasarkan kategori</h2>
+        <ul>
+            <li><a href="#">HTML dan CSS</a></li>
+            <li><a href="#">Javascript</a></li>
+            <li><a href="#">Photoshop</a></li>
+            <li><a href="#">Inspirasi</a></li>
+            <li><a href="#">Berita</a></li>
+            <li><a href="#">Off Topic</a></li>
+        </ul>
+    </div><!-- Penutup div sidebar -->
+
+    <div id="footer">
+        <p>jordan.air copyright 2026 by firly</p>
+    </div>
+
+</div><!-- Penutup div wrapper -->
+
+
+
+</body>
+</html>
